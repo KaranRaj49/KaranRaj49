@@ -72,23 +72,24 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=KaranRaj49&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=KaranRaj49&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaranRaj49&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaranRaj49&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=KaranRaj49&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=KaranRaj49&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
+
 ## 🐍 Contribution Graph
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/KaranRaj49/KaranRaj49/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/KaranRaj49/KaranRaj49/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 
 </div>
 
